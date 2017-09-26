@@ -1,2 +1,2 @@
 Welcome to the meuEmpregado wiki!
-![](C:\Users\carla\Desktop\Diagrama\DiagramaClasse_Atestado)
+![proto](https://github.com/CarlaDaniele/meuEmpregado/blob/master/.gitignore/DiagramaClasse_Atestado.png)
