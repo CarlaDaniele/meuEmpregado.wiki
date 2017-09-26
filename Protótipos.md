@@ -1,0 +1,1 @@
+![photo](https://github.com/CarlaDaniele/meuEmpregado/blob/master/.gitignore/Atestados%20e%20Licen%C3%A7as.png)
