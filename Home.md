@@ -1,6 +1,7 @@
 Welcome to the meuEmpregado wiki!
 
 Requisitos Funcionais
+
 RF01 - Gerenciar Licenças e Atestados Médicos
 
 Diagrama de Classe
