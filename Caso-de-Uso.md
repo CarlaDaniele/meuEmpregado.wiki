@@ -4,7 +4,7 @@ RF01 – Gerenciar Atestados e Licenças Médicas.
 
 	Permite ao usuário (empregador) pesquisar as licenças e atestados já registrados no sistema e a possibilidade de incluir novos registros.
 
-	Informações importantes: nome do empregado, data de inclusão desse registro, o motivo do afastamento, data do afastamento, data do retorno, período de seguro, caso o empregado tenha ficado em afastamento por certo período, códigos que dizem respeito ao governo e precisam ser apresentadas ao mesmo: FGTS, PIS, RAIS, ESocial.
+	Informações importantes: nome do empregado, data de inclusão desse registro, tipo de afastamento (licença ou atestado), data do afastamento e data do retorno.
 
 
 
